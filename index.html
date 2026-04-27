@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kalkulator Resistor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="calculator">
+  <h2>Kalkulator Resistor</h2>
+  <p> <center>by syamil</center></p>
+
+  <div class="input-group">
+    <label>Pita 1 (Angka 1):</label>
+    <select id="band1" onchange="hitung()">
+      <option value="0">Hitam (0)</option>
+      <option value="1">Cokelat (1)</option>
+      <option value="2">Merah (2)</option>
+      <option value="3">Oranye (3)</option>
+      <option value="4">Kuning (4)</option>
+      <option value="5">Hijau (5)</option>
+      <option value="6">Biru (6)</option>
+      <option value="7">Ungu (7)</option>
+      <option value="8">Abu-abu (8)</option>
+      <option value="9">Putih (9)</option>
+    </select>
+  </div>
+
+  <div class="input-group">
+    <label>Pita 2 (Angka 2):</label>
+    <select id="band2" onchange="hitung()">
+      <option value="0">Hitam (0)</option>
+      <option value="1">Cokelat (1)</option>
+      <option value="2">Merah (2)</option>
+      <option value="3">Oranye (3)</option>
+      <option value="4">Kuning (4)</option>
+      <option value="5">Hijau (5)</option>
+      <option value="6">Biru (6)</option>
+      <option value="7">Ungu (7)</option>
+      <option value="8">Abu-abu (8)</option>
+      <option value="9">Putih (9)</option>
+    </select>
+  </div>
+
+  <div class="input-group">
+    <label>Pita 3 (Pengali):</label>
+    <select id="multiplier" onchange="hitung()">
+      <option value="1">Hitam (x1)</option>
+      <option value="10">Cokelat (x10)</option>
+      <option value="100">Merah (x100)</option>
+      <option value="1000">Oranye (x1K)</option>
+      <option value="10000">Kuning (x10K)</option>
+      <option value="100000">Hijau (x100K)</option>
+      <option value="1000000">Biru (x1M)</option>
+      <option value="0.1">Emas (x0.1)</option>
+      <option value="0.01">Perak (x0.01)</option>
+    </select>
+  </div>
+
+  <div class="input-group">
+    <label>Pita 4 (Toleransi):</label>
+    <select id="tolerance" onchange="hitung()">
+      <option value="1">Cokelat (±1%)</option>
+      <option value="2">Merah (±2%)</option>
+      <option value="0.5">Hijau (±0.5%)</option>
+      <option value="0.25">Biru (±0.25%)</option>
+      <option value="0.1">Ungu (±0.1%)</option>
+      <option value="5" selected>Emas (±5%)</option>
+      <option value="10">Perak (±10%)</option>
+    </select>
+  </div>
+
+  <div class="result-box">
+    <h3>Nilai Hambatan:</h3>
+    <p id="hasilTeks">0 Ω ±5%</p>
+  </div>
+</div>
+<script src="script.js"> </script>
+</body>
+</html>
